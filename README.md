@@ -212,10 +212,12 @@ rules, and atomic-write behavior.
 Start with [`docs/index.md`](docs/index.md), which identifies the canonical
 document for each topic.
 
+Run `make docs` to generate the Doxygen API reference.
+
 - [`docs/architecture.md`](docs/architecture.md): dependency boundaries,
   ownership, and runtime flows.
-- [`docs/development.md`](docs/development.md): contributor workflow, test
-  expectations, smoke checks, and release publishing.
+- [`docs/development.md`](docs/development.md): Doxygen setup, contributor
+  workflow, test expectations, smoke checks, and release publishing.
 - [`docs/design-specification.md`](docs/design-specification.md): product
   direction and design invariants.
 - [`docs/track-format.md`](docs/track-format.md): editable draft format.

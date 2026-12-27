@@ -1,0 +1,11 @@
+PROJECT_NAME           = "Neon Racer"
+OUTPUT_DIRECTORY       = build/docs
+INPUT                  = README.md docs include src
+USE_MDFILE_AS_MAINPAGE = README.md
+RECURSIVE              = YES
+FILE_PATTERNS          = *.md *.hpp *.cpp
+EXTRACT_ALL            = YES
+SOURCE_BROWSER         = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+QUIET                  = YES
