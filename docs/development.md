@@ -43,6 +43,16 @@ Run `make docs` from the repository root and open `build/docs/html/index.html`
 in a browser. The reference includes the project guides and a searchable
 source browser for `include/` and `src/`. Run `make docs` again after changes.
 
+### Publish to GitHub Pages
+
+In the repository's **Settings → Pages**, select **GitHub Actions** as the
+publishing source. The [Publish documentation workflow](https://github.com/LucaPrevi0o/neon-racer/actions/workflows/pages.yml)
+runs on every push to `main`. It publishes `build/docs/html/`, including the
+browsable C++ source. The deployment summary links to the live site.
+
+To republish, open **Actions → Publish documentation → Run workflow** and
+select `main`. Runs from other branches skip publication.
+
 ## Before changing code
 
 1. Read [`architecture.md`](architecture.md) and identify the module that owns
