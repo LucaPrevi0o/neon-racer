@@ -190,19 +190,25 @@ REPOSITORY_HARDENING_TEST_SOURCES := tests/unit/test_repository_hardening.cpp \
 	$(DRAFT_PERSISTENCE_SOURCES) \
 	$(RACE_TRACK_SOURCES)
 
-.PHONY: all build run test clean help publish-tag neon-racer racer racer-test
+.PHONY: all build run test docs clean help publish-tag neon-racer racer racer-test
 
 help:
 	@echo "Usage:"
 	@echo "  make build                Build Neon Racer"
 	@echo "  make run                  Build and run Neon Racer"
 	@echo "  make test                 Build and run headless unit tests"
+	@echo "  make docs                 Generate HTML documentation with Doxygen"
 	@echo "  make publish-tag TAG=vX   Push main and one version tag to GitHub"
 	@echo "  make clean                Remove generated build products"
 
 all: build
 
 build: $(APP)
+
+docs:
+	@mkdir -p $(BUILD_DIR)
+	doxygen Doxyfile
+	@echo "Open $(BUILD_DIR)/docs/html/index.html"
 
 $(APP): $(APP_SOURCES)
 	@mkdir -p $(dir $@)

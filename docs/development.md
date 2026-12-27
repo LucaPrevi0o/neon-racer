@@ -32,6 +32,17 @@ Track, race-physics, vehicle-dynamics, ghost-replay, time-trial,
 playable-package, and main-menu-flow tests must neither include nor link
 Raylib.
 
+## Generate the API reference
+
+Install [Doxygen](https://www.doxygen.nl/download.html) and make sure
+`doxygen --version` works in your shell. On macOS you can use
+`brew install doxygen`, or on Debian and Ubuntu use `sudo apt install doxygen`.
+Only documentation generation requires Doxygen.
+
+Run `make docs` from the repository root and open `build/docs/html/index.html`
+in a browser. The reference includes the project guides and a searchable
+source browser for `include/` and `src/`. Run `make docs` again after changes.
+
 ## Before changing code
 
 1. Read [`architecture.md`](architecture.md) and identify the module that owns
